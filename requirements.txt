@@ -1,0 +1,10 @@
+customtkinter
+vosk
+piper-tts
+ollama
+pyautogui
+pillow
+rich
+pycaw
+keyboard
+psutil
